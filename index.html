@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-image: url(starter-code/assets/home/background-home-desktop.jpg);
+        display: flex;
+      }
+      .container {
+        width: 1450px;
+        height: 700px;
+      }
+      .right {
+        color: white;
+        background-color: rgba(190, 190, 190, 0.5);
+        display: flex;
+        flex-direction: row;
+        padding: 20px;
+        gap: 60px;
+        padding-left: 80px;
+        padding-right: 190px;
+      }
+      .nav-link {
+        color: white;
+        text-decoration: none;
+        font-family: monospace;
+        letter-spacing: 2px;
+      }
+      .nav-link:focus,
+      .nav-link:hover {
+        text-decoration: underline;
+      }
+      .container1 {
+        display: flex;
+
+        align-items: end;
+        justify-content: end;
+      }
+      .container2 {
+        border-bottom: 1px solid white;
+        width: 500px;
+        margin-left: 130px;
+        position: absolute;
+        top: 50px;
+      }
+      .second {
+        color: white;
+        padding: 180px;
+        display: flex;
+        flex-direction: column;
+        line-height: 25px;
+      }
+      .lastone {
+        background-color: white;
+        border-radius: 50%;
+        width: 300px;
+        height: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 20px;
+      }
+      .last {
+        display: flex;
+        justify-content: end;
+        margin-top: -300px;
+        margin-right: 90px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="container2"></div>
+      <div class="container1">
+        <div class="right">
+          <a class="nav-link" href="starter-code/index.html">00 HOME</a>
+          <a class="nav-link" href="destination.html">01 DESTINATION</a>
+          <a class="nav-link" href="starter-code/crew-commander.html"
+            >02 CREW</a
+          >
+          <a class="nav-link" href="starter-code/technology-vehicle.html"
+            >03 TECHNOLOGY</a
+          >
+        </div>
+      </div>
+      <div class="second">
+        <p>SO, YOU WANT TO TRAVEL TO</p>
+
+        <h1 style="font-size: 140px">SPACE</h1>
+        <p style="line-height: 20px">
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nostrum,
+          totam id. Doloremque quo aut omnis a similique quidem, ab, totam
+          tenetur quaerat animi vitae vel reiciendis nam nulla nihil. Id.
+        </p>
+      </div>
+      <div class="last">
+        <p class="lastone">EXPLORE</p>
+      </div>
+    </div>
+  </body>
+</html>
